@@ -345,6 +345,7 @@ As consultas utilizam os comandos SELECT, WHERE, ORDER BY e JOIN, permitindo a s
 #### 5 – Consultar leitores com carteirinhas vencidas
 **Objetivo:** identificar os leitores que precisam renovar suas carteirinhas, apresentando suas informações de contato.
 ![enter image description here](https://i.imgur.com/dn0iWLF.png)
+
     SELECT
         l.id_leitor,
         l.nome,
